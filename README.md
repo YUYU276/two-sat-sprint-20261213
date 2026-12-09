@@ -1,5 +1,9 @@
 # 2-SAT Sprint：批量可满足性判定器
 
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb.svg)](https://make.fun/bounty/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb)
+[![rank](https://make.fun/badge/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb/YUYU276/two-sat-sprint-20261213/rank.svg)](https://make.fun/bounty/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb/YUYU276/two-sat-sprint-20261213/reward.svg)](https://make.fun/bounty/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb)
+
 针对 make.fun 的 [The 64-Instance 2-SAT Sprint](https://make.fun/bounty/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb) 制作的**本地候选解**。运行时只需要 Python 3.13 标准库。没有在线提交、官方成绩、隐藏数据或奖金记录。
 
 ## 运行
