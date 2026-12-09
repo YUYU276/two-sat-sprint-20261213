@@ -1,0 +1,3 @@
+ex1-brief.in: no CLI arguments; real mounted /input and /output; both output files exact.
+p1-practice.in: no CLI arguments; real mounted /input and /output; both output files exact.
+p2-chains.in: no CLI arguments; real mounted /input and /output; both output files exact.

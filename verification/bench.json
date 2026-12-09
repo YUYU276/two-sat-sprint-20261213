@@ -1,0 +1,890 @@
+{
+  "python": "3.13.5",
+  "os": "Linux",
+  "machine": "x86_64",
+  "rounds": 7,
+  "method": "Fresh Python child; one untimed warm-up per entry/case then balanced interleaving; CPU=user+system from wait4; wall includes interpreter startup and file I/O; no null-control subtraction.",
+  "timings_units": "[CPU ms, wall ms]",
+  "cases": {
+    "ex1-brief": {
+      "instances": 2,
+      "input_sha256": "104a1ddebbb7a887c9fdd7bcb53ffc5fcbec0060ea36f8d3b17637ceeb359e2f",
+      "output_sha256": "05f4c6fc0e2fb9602f32e297f0c4a21b4f86c321689b28af2875fd4c977a99ee",
+      "summary": {
+        "candidate": {
+          "cpu_median_ms": 15.717,
+          "wall_median_ms": 15.922,
+          "wall_max_ms": 22.419
+        },
+        "baseline": {
+          "cpu_median_ms": 13.392,
+          "wall_median_ms": 13.614,
+          "wall_max_ms": 29.097
+        }
+      },
+      "baseline_over_candidate_cpu": 0.85,
+      "samples": {
+        "candidate": [
+          [
+            22.236,
+            22.419
+          ],
+          [
+            15.717,
+            15.922
+          ],
+          [
+            19.725,
+            19.893
+          ],
+          [
+            18.001,
+            18.244
+          ],
+          [
+            12.252,
+            12.634
+          ],
+          [
+            14.557,
+            14.936
+          ],
+          [
+            14.766,
+            15.01
+          ]
+        ],
+        "baseline": [
+          [
+            10.762,
+            11.025
+          ],
+          [
+            10.923,
+            11.119
+          ],
+          [
+            12.601,
+            12.892
+          ],
+          [
+            14.396,
+            14.64
+          ],
+          [
+            27.057,
+            29.097
+          ],
+          [
+            20.14,
+            20.372
+          ],
+          [
+            13.392,
+            13.614
+          ]
+        ]
+      }
+    },
+    "p1-practice": {
+      "instances": 64,
+      "input_sha256": "7e2ca19e386e032520b5b983427eff3b43475897c67119f4004ecff6ce802d61",
+      "output_sha256": "7567b83837ab6b6b39543d4a3eaecc0f4b05ba36c0fe184c7a51e2e8a8aa76cc",
+      "summary": {
+        "candidate": {
+          "cpu_median_ms": 37.234,
+          "wall_median_ms": 37.488,
+          "wall_max_ms": 41.073
+        },
+        "baseline": {
+          "cpu_median_ms": 66.634,
+          "wall_median_ms": 67.03,
+          "wall_max_ms": 77.537
+        }
+      },
+      "baseline_over_candidate_cpu": 1.79,
+      "samples": {
+        "candidate": [
+          [
+            31.386,
+            31.692
+          ],
+          [
+            35.06,
+            35.304
+          ],
+          [
+            38.247,
+            38.504
+          ],
+          [
+            35.511,
+            35.864
+          ],
+          [
+            40.803,
+            41.073
+          ],
+          [
+            37.234,
+            37.488
+          ],
+          [
+            37.357,
+            37.603
+          ]
+        ],
+        "baseline": [
+          [
+            70.127,
+            70.413
+          ],
+          [
+            65.663,
+            65.916
+          ],
+          [
+            62.497,
+            62.854
+          ],
+          [
+            62.686,
+            62.94
+          ],
+          [
+            76.917,
+            77.537
+          ],
+          [
+            74.589,
+            75.135
+          ],
+          [
+            66.634,
+            67.03
+          ]
+        ]
+      }
+    },
+    "p2-chains": {
+      "instances": 10,
+      "input_sha256": "2cd50f9a7f2f78befcc6dbbfdf819e482d40ccbd52da370f93b7ba686469dad4",
+      "output_sha256": "0e224e7299b27a3be80e85999a9c058efddfdd99023633e0ab9a8577ef46443f",
+      "summary": {
+        "candidate": {
+          "cpu_median_ms": 35.634,
+          "wall_median_ms": 36.1,
+          "wall_max_ms": 57.905
+        },
+        "baseline": {
+          "cpu_median_ms": 63.512,
+          "wall_median_ms": 63.885,
+          "wall_max_ms": 72.289
+        }
+      },
+      "baseline_over_candidate_cpu": 1.78,
+      "samples": {
+        "candidate": [
+          [
+            30.894,
+            31.147
+          ],
+          [
+            39.11,
+            39.371
+          ],
+          [
+            32.778,
+            33.177
+          ],
+          [
+            35.883,
+            36.117
+          ],
+          [
+            32.505,
+            32.843
+          ],
+          [
+            57.487,
+            57.905
+          ],
+          [
+            35.634,
+            36.1
+          ]
+        ],
+        "baseline": [
+          [
+            66.722,
+            67.0
+          ],
+          [
+            63.512,
+            63.885
+          ],
+          [
+            68.168,
+            68.424
+          ],
+          [
+            61.025,
+            61.275
+          ],
+          [
+            60.978,
+            61.231
+          ],
+          [
+            72.005,
+            72.289
+          ],
+          [
+            60.602,
+            60.831
+          ]
+        ]
+      }
+    },
+    "max_48k": {
+      "instances": 4,
+      "input_sha256": "9704834a4b9644aa823e3ffeaface3546016a8fbc2c7b41a8b4389be86953836",
+      "output_sha256": "f53585f2aa5a61e2a31bc7ac2b4b7b0ce8f85f59f46220cf98b10a9e3a6d078a",
+      "summary": {
+        "candidate": {
+          "cpu_median_ms": 33.493,
+          "wall_median_ms": 33.76,
+          "wall_max_ms": 39.088
+        },
+        "baseline": {
+          "cpu_median_ms": 78.822,
+          "wall_median_ms": 79.082,
+          "wall_max_ms": 115.263
+        }
+      },
+      "baseline_over_candidate_cpu": 2.35,
+      "samples": {
+        "candidate": [
+          [
+            31.529,
+            31.807
+          ],
+          [
+            38.804,
+            39.088
+          ],
+          [
+            34.473,
+            34.741
+          ],
+          [
+            33.493,
+            33.76
+          ],
+          [
+            30.317,
+            30.605
+          ],
+          [
+            29.464,
+            29.7
+          ],
+          [
+            36.482,
+            36.784
+          ]
+        ],
+        "baseline": [
+          [
+            73.796,
+            74.093
+          ],
+          [
+            78.822,
+            79.082
+          ],
+          [
+            88.7,
+            89.014
+          ],
+          [
+            67.923,
+            68.175
+          ],
+          [
+            66.499,
+            70.824
+          ],
+          [
+            79.346,
+            79.651
+          ],
+          [
+            114.699,
+            115.263
+          ]
+        ]
+      }
+    },
+    "sparse_64": {
+      "instances": 64,
+      "input_sha256": "1f1bfc4ebbf7d84c37c1258a9691102857e1a23bc6e95513971c6e47fa6a1e62",
+      "output_sha256": "7b2336edaffce3539908178a8e7814ac052be180e9313701139a2ee5c5df9ac5",
+      "summary": {
+        "candidate": {
+          "cpu_median_ms": 20.873,
+          "wall_median_ms": 21.059,
+          "wall_max_ms": 23.184
+        },
+        "baseline": {
+          "cpu_median_ms": 93.854,
+          "wall_median_ms": 94.214,
+          "wall_max_ms": 96.248
+        }
+      },
+      "baseline_over_candidate_cpu": 4.5,
+      "samples": {
+        "candidate": [
+          [
+            18.108,
+            18.351
+          ],
+          [
+            19.229,
+            19.406
+          ],
+          [
+            21.447,
+            21.61
+          ],
+          [
+            21.906,
+            22.071
+          ],
+          [
+            23.015,
+            23.184
+          ],
+          [
+            20.005,
+            20.21
+          ],
+          [
+            20.873,
+            21.059
+          ]
+        ],
+        "baseline": [
+          [
+            93.964,
+            94.214
+          ],
+          [
+            93.854,
+            94.265
+          ],
+          [
+            89.877,
+            90.206
+          ],
+          [
+            86.694,
+            86.912
+          ],
+          [
+            96.027,
+            96.248
+          ],
+          [
+            94.829,
+            95.075
+          ],
+          [
+            92.55,
+            92.809
+          ]
+        ]
+      }
+    },
+    "batch_48k": {
+      "instances": 64,
+      "input_sha256": "82513a54279d4def94aac662735333401e90bd4196d9d16c30652e358dcd07ad",
+      "output_sha256": "7b2336edaffce3539908178a8e7814ac052be180e9313701139a2ee5c5df9ac5",
+      "summary": {
+        "candidate": {
+          "cpu_median_ms": 34.948,
+          "wall_median_ms": 35.25,
+          "wall_max_ms": 46.022
+        },
+        "baseline": {
+          "cpu_median_ms": 77.035,
+          "wall_median_ms": 77.323,
+          "wall_max_ms": 84.17
+        }
+      },
+      "baseline_over_candidate_cpu": 2.2,
+      "samples": {
+        "candidate": [
+          [
+            37.4,
+            37.682
+          ],
+          [
+            34.153,
+            34.451
+          ],
+          [
+            38.049,
+            38.358
+          ],
+          [
+            45.74,
+            46.022
+          ],
+          [
+            34.531,
+            35.039
+          ],
+          [
+            34.585,
+            34.953
+          ],
+          [
+            34.948,
+            35.25
+          ]
+        ],
+        "baseline": [
+          [
+            76.112,
+            76.592
+          ],
+          [
+            83.819,
+            84.17
+          ],
+          [
+            74.961,
+            75.224
+          ],
+          [
+            77.276,
+            77.702
+          ],
+          [
+            77.035,
+            77.323
+          ],
+          [
+            74.344,
+            74.778
+          ],
+          [
+            81.169,
+            81.444
+          ]
+        ]
+      }
+    },
+    "deep_chains": {
+      "instances": 10,
+      "input_sha256": "147d22bb01a16995336b4977b587262d66765c407b11298eea8227c6f3c0c057",
+      "output_sha256": "6a89d279f9594c3a9bae7e09b58422e64a75aa4b3f1e1747ffaa836eabfdcba9",
+      "summary": {
+        "candidate": {
+          "cpu_median_ms": 24.447,
+          "wall_median_ms": 24.64,
+          "wall_max_ms": 32.412
+        },
+        "baseline": {
+          "cpu_median_ms": 42.113,
+          "wall_median_ms": 42.353,
+          "wall_max_ms": 59.894
+        }
+      },
+      "baseline_over_candidate_cpu": 1.72,
+      "samples": {
+        "candidate": [
+          [
+            25.005,
+            25.638
+          ],
+          [
+            32.252,
+            32.412
+          ],
+          [
+            24.447,
+            24.64
+          ],
+          [
+            22.914,
+            23.061
+          ],
+          [
+            25.923,
+            26.068
+          ],
+          [
+            23.167,
+            23.382
+          ],
+          [
+            24.151,
+            24.342
+          ]
+        ],
+        "baseline": [
+          [
+            58.819,
+            59.894
+          ],
+          [
+            42.867,
+            43.078
+          ],
+          [
+            41.979,
+            42.136
+          ],
+          [
+            46.915,
+            47.158
+          ],
+          [
+            41.139,
+            41.294
+          ],
+          [
+            41.607,
+            41.755
+          ],
+          [
+            42.113,
+            42.353
+          ]
+        ]
+      }
+    },
+    "one_two_way": {
+      "instances": 20,
+      "input_sha256": "095cfb1dd13008d236e1c00ba95420038dda7a73ed5bfb4ee32d1b833d8b02e2",
+      "output_sha256": "03cae877882f22fdbdb928078fe0f288d62086baf79bb97a9e096a545bf5f3d4",
+      "summary": {
+        "candidate": {
+          "cpu_median_ms": 28.881,
+          "wall_median_ms": 29.095,
+          "wall_max_ms": 31.215
+        },
+        "baseline": {
+          "cpu_median_ms": 58.13,
+          "wall_median_ms": 58.377,
+          "wall_max_ms": 73.312
+        }
+      },
+      "baseline_over_candidate_cpu": 2.01,
+      "samples": {
+        "candidate": [
+          [
+            27.858,
+            28.117
+          ],
+          [
+            28.039,
+            28.243
+          ],
+          [
+            30.982,
+            31.215
+          ],
+          [
+            28.431,
+            28.656
+          ],
+          [
+            28.881,
+            29.095
+          ],
+          [
+            29.026,
+            29.422
+          ],
+          [
+            29.35,
+            29.616
+          ]
+        ],
+        "baseline": [
+          [
+            58.808,
+            59.033
+          ],
+          [
+            54.549,
+            54.792
+          ],
+          [
+            58.13,
+            58.377
+          ],
+          [
+            57.584,
+            57.862
+          ],
+          [
+            55.863,
+            56.124
+          ],
+          [
+            73.042,
+            73.312
+          ],
+          [
+            65.177,
+            65.414
+          ]
+        ]
+      }
+    },
+    "endpoints_and_scc": {
+      "instances": 8,
+      "input_sha256": "aa29b36c83951bf2302ee76ab129843d59c03a651903feba1cbb7ccfcdc2ccb8",
+      "output_sha256": "00447e4e2ea674d56c31b13a633795db0868019148cf88c193a228812fc70993",
+      "summary": {
+        "candidate": {
+          "cpu_median_ms": 19.551,
+          "wall_median_ms": 19.841,
+          "wall_max_ms": 21.282
+        },
+        "baseline": {
+          "cpu_median_ms": 36.153,
+          "wall_median_ms": 36.572,
+          "wall_max_ms": 42.425
+        }
+      },
+      "baseline_over_candidate_cpu": 1.85,
+      "samples": {
+        "candidate": [
+          [
+            21.025,
+            21.282
+          ],
+          [
+            20.489,
+            20.782
+          ],
+          [
+            18.653,
+            18.886
+          ],
+          [
+            18.596,
+            19.01
+          ],
+          [
+            18.528,
+            18.68
+          ],
+          [
+            19.668,
+            19.841
+          ],
+          [
+            19.551,
+            19.986
+          ]
+        ],
+        "baseline": [
+          [
+            32.924,
+            33.172
+          ],
+          [
+            33.677,
+            33.945
+          ],
+          [
+            33.419,
+            33.669
+          ],
+          [
+            36.153,
+            36.572
+          ],
+          [
+            39.946,
+            40.1
+          ],
+          [
+            39.716,
+            40.021
+          ],
+          [
+            42.185,
+            42.425
+          ]
+        ]
+      }
+    },
+    "bounded_fallback": {
+      "instances": 2,
+      "input_sha256": "3e090364afe203558451ff4fb09b9ee613cdbb0ab5bc2942b98fe63533f5eccd",
+      "output_sha256": "05f4c6fc0e2fb9602f32e297f0c4a21b4f86c321689b28af2875fd4c977a99ee",
+      "summary": {
+        "candidate": {
+          "cpu_median_ms": 13.909,
+          "wall_median_ms": 14.112,
+          "wall_max_ms": 21.463
+        },
+        "baseline": {
+          "cpu_median_ms": 13.88,
+          "wall_median_ms": 14.013,
+          "wall_max_ms": 16.57
+        }
+      },
+      "baseline_over_candidate_cpu": 1.0,
+      "samples": {
+        "candidate": [
+          [
+            13.909,
+            14.112
+          ],
+          [
+            13.112,
+            13.328
+          ],
+          [
+            15.225,
+            18.074
+          ],
+          [
+            21.287,
+            21.463
+          ],
+          [
+            13.981,
+            14.177
+          ],
+          [
+            12.61,
+            12.779
+          ],
+          [
+            12.498,
+            12.606
+          ]
+        ],
+        "baseline": [
+          [
+            16.157,
+            16.344
+          ],
+          [
+            9.893,
+            13.738
+          ],
+          [
+            13.88,
+            14.013
+          ],
+          [
+            16.169,
+            16.57
+          ],
+          [
+            15.992,
+            16.167
+          ],
+          [
+            12.432,
+            12.557
+          ],
+          [
+            13.35,
+            13.475
+          ]
+        ]
+      }
+    },
+    "threshold": {
+      "instances": 64,
+      "input_sha256": "972def7ebdaebf020cfa0f271d17d953f9c57eb89386af1cf1b44437f96c4b18",
+      "output_sha256": "b5ac0c25728264c8238e7b785ed83d87f8e5b34234eccf73ed0ff2d43b996fd5",
+      "summary": {
+        "candidate": {
+          "cpu_median_ms": 29.959,
+          "wall_median_ms": 30.125,
+          "wall_max_ms": 37.783
+        },
+        "baseline": {
+          "cpu_median_ms": 65.229,
+          "wall_median_ms": 65.414,
+          "wall_max_ms": 71.234
+        }
+      },
+      "baseline_over_candidate_cpu": 2.18,
+      "samples": {
+        "candidate": [
+          [
+            29.959,
+            30.125
+          ],
+          [
+            37.603,
+            37.783
+          ],
+          [
+            29.345,
+            29.518
+          ],
+          [
+            35.835,
+            36.02
+          ],
+          [
+            33.758,
+            33.934
+          ],
+          [
+            28.732,
+            28.91
+          ],
+          [
+            26.233,
+            26.438
+          ]
+        ],
+        "baseline": [
+          [
+            65.116,
+            65.282
+          ],
+          [
+            65.229,
+            65.414
+          ],
+          [
+            65.676,
+            65.893
+          ],
+          [
+            65.77,
+            66.022
+          ],
+          [
+            70.982,
+            71.234
+          ],
+          [
+            60.757,
+            60.947
+          ],
+          [
+            63.384,
+            63.556
+          ]
+        ]
+      }
+    }
+  }
+}

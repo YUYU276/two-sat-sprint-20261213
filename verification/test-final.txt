@@ -1,0 +1,14 @@
+exhaustive: 1030 formulas, 384 SAT, truth table + independent Kosaraju + direct fallback
+random: 3072 formulas, 1969 SAT, truth table + independent Kosaraju + direct fallback
+max_48k: 4 formulas, 48000 clauses, 2 SAT; two identical file runs
+sparse_64: 64 formulas, 11520 clauses, 32 SAT; two identical file runs
+batch_48k: 64 formulas, 48000 clauses, 32 SAT; two identical file runs
+deep_chains: 10 formulas, 20005 clauses, 5 SAT; two identical file runs
+one_two_way: 20 formulas, 24010 clauses, 10 SAT; two identical file runs
+endpoints_and_scc: 8 formulas, 18011 clauses, 4 SAT; two identical file runs
+bounded_fallback: 2 formulas, 1002 clauses, 1 SAT; two identical file runs
+threshold: 64 random formulas, 30 SAT; independent oracle, two file runs
+ex1-brief: 2 official answers; two exact file runs; answer sha256=05f4c6fc0e2fb9602f32e297f0c4a21b4f86c321689b28af2875fd4c977a99ee
+p1-practice: 64 official answers; two exact file runs; answer sha256=7567b83837ab6b6b39543d4a3eaecc0f4b05ba36c0fe184c7a51e2e8a8aa76cc
+p2-chains: 10 official answers; two exact file runs; answer sha256=0e224e7299b27a3be80e85999a9c058efddfdd99023633e0ab9a8577ef46443f
+PASS: 4414 independently checked formulas.

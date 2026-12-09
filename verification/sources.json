@@ -1,0 +1,21 @@
+{
+  "date_checked_utc": "2026-12-09",
+  "title": "The 64-Instance 2-SAT Sprint",
+  "spec": "https://make.fun/api/competitions/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb",
+  "requirements": "https://make.fun/api/competitions/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb/requirements",
+  "public_kit": "https://make.fun/c/u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb/kit",
+  "public_kit_tar_gz_sha256": "c8843a1c7c9bed6cb805b17bc41f4c07120374cd03e994d092fa066850d85f49",
+  "kit_rules_bundle_sha256": "8d446660cd7d889deafe815510a2358c8dfce886fb171eddd12053f03ddf03ff",
+  "fee_usdc_once_per_account": "1.06",
+  "entry_deadline_utc": "2026-12-13T09:00:00.000Z",
+  "public_example_files_sha256": {
+    "examples/input/ex1-brief.in": "104a1ddebbb7a887c9fdd7bcb53ffc5fcbec0060ea36f8d3b17637ceeb359e2f",
+    "examples/input/p1-practice.in": "7e2ca19e386e032520b5b983427eff3b43475897c67119f4004ecff6ce802d61",
+    "examples/input/p2-chains.in": "2cd50f9a7f2f78befcc6dbbfdf819e482d40ccbd52da370f93b7ba686469dad4",
+    "examples/reference/ex1-brief.out": "05f4c6fc0e2fb9602f32e297f0c4a21b4f86c321689b28af2875fd4c977a99ee",
+    "examples/reference/manifest.json": "dab1ad301d2c06c24e94411be5b67c32d12a00b8d07a1192caf1cb29ba4c7caf",
+    "examples/reference/p1-practice.out": "7567b83837ab6b6b39543d4a3eaecc0f4b05ba36c0fe184c7a51e2e8a8aa76cc",
+    "examples/reference/p2-chains.out": "0e224e7299b27a3be80e85999a9c058efddfdd99023633e0ab9a8577ef46443f"
+  },
+  "verification_scope": "Public dev cases only. No online grade, hidden-data access, entry or fee payment."
+}
